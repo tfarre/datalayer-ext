@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DataLayer - Full view</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🖥️ Full DataLayer View</h1>
+        <div class="actions">
+          <button id="copy-btn">📋 Copy</button>
+          <button id="download-btn">⬇️ Download</button>
+        </div>
+      </header>
+
+      <div id="status" class="status hidden"></div>
+
+      <div style="margin: 8px 0; display:flex; gap:8px; align-items:center;">
+        <input id="filter" placeholder="Filter / search (enter text to highlight)" style="flex:1; padding:6px 8px; font-size:13px; border-radius:6px; border:1px solid #444; background:#111; color:#ddd;" />
+        <button id="clear-btn" title="Clear stored snapshot" style="background:#6a6a6a">Clear</button>
+      </div>
+
+      <div id="content" class="content">
+        <pre id="json-output">Loading…</pre>
+      </div>
+    </div>
+
+    <script src="fullview.js"></script>
+  </body>
+</html>

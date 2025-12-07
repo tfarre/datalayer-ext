@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DataLayer Viewer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📊 DataLayer Viewer</h1>
+      <div class="actions">
+        <button id="refresh-btn" title="Refresh">🔄 Refresh</button>
+        <button id="open-btn" title="Open full view">🖥️ Full</button>
+        <button id="copy-btn" title="Copy to clipboard">📋 Copy</button>
+      </div>
+    </header>
+
+    <div id="status" class="status hidden"></div>
+
+    <div id="content" class="content">
+      <div class="loading">Loading dataLayer...</div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
